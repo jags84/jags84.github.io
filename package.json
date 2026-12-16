@@ -10,7 +10,7 @@
     "cv:photo": "astro build && node scripts/build-cv.mjs --photo"
   },
   "dependencies": {
-    "@fontsource-variable/inter": "5.3.0",
-    "astro": "7.4.7"
+    "@fontsource-variable/inter": "5.3.2",
+    "astro": "7.5.1"
   }
 }
